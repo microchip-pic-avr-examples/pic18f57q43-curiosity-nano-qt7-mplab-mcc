@@ -7,7 +7,7 @@
         "version": "1.0.0",
         "displayName": "Self Capacitance Example using QT7 XPRO for PIC18F57Q43",
         "projectName": "pic18f57q43-curiosity-nano-qt7-mplab-mcc",
-        "shortDescription": "This code example demonstrates how to use QT7 Xplained Pro with PIC18F57Q43 microcontroller.",
+        "shortDescription": "This code example demonstrates how to use QT7 Xplained Pro with PIC18F57Q43 microcontroller",
         "ide": {
             "name": "MPLAB X",
             "semverRange": ">=6.25.0"
@@ -20,11 +20,11 @@
         ],
         "dfp": {
             "name": "PIC18F-Q_DFP",
-            "semverRange": "1.28.451"
+            "semverRange": "^1.28.451"
         },
         "configurator": {
             "name": "MCC",
-            "semverRange": "5.6.2"
+            "semverRange": ">=5.6.2"
         },
         "device": {
             "metaDataVersion": "1.0.0",
