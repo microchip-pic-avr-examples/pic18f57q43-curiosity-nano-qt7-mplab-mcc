@@ -8,44 +8,64 @@
    </picture>
 </a>
 
-# Update the title for pic18f57q43-curiosity-nano-qt7-mplab-mcc here
+# Self Capacitance Touch Sensors Example using QT7 Xplained Pro and PIC18F57Q43 Curiosity Nano Evaluation Kit
 
-<!-- This is where the introduction to the example goes, including mentioning the peripherals used -->
+This example showcases a self-capacitance touch application using the PIC18F57Q43 Curiosity Nano Evaluation Kit in combination with the QT7 Xplained Pro extension board. The project offers user feedback for touch events either through the onboard LEDs on the QT7 XPRO or by displaying data on a PC using MPLAB® Data Visualizer over USB.
 
 ## Related Documentation
 
-<!-- Any information about an application note or tech brief can be linked here. Use unbreakable links!
-     In addition a link to the device family landing page and relevant peripheral pages as well:
-     - [AN3381 - Brushless DC Fan Speed Control Using Temperature Input and Tachometer Feedback](https://microchip.com/00003381/)
-     - [PIC18F-Q10 Family Product Page](https://www.microchip.com/design-centers/8-bit/pic-mcus/device-selection/pic18f-q10-product-family) -->
+- [PIC18F57Q43 Curiosity Nano Evaluation Kit User Guide](https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/UserGuides/PIC18F57Q43-Curiosity-Nano-HW-UserGuide-DS40002186B.pdf)
+- [Curiosity Nano Touch Adapter User Guide](https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/UserGuides/40002191A.pdf)
+- [QT7 Xplained Pro Extension Kit](https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/UserGuides/QT7XplainedProUserGuide50002725A.pdf)
+
 
 ## Software Used
 
-<!-- All software used in this example must be listed here. Use unbreakable links!
-     - MPLAB® X IDE 5.30 or newer [(microchip.com/mplab/mplab-x-ide)](http://www.microchip.com/mplab/mplab-x-ide)
-     - MPLAB® XC8 2.10 or a newer compiler [(microchip.com/mplab/compilers)](http://www.microchip.com/mplab/compilers)
-     - MPLAB® Code Configurator (MCC) 3.95.0 or newer [(microchip.com/mplab/mplab-code-configurator)](https://www.microchip.com/mplab/mplab-code-configurator)
-     - MPLAB® Code Configurator (MCC) Device Libraries PIC10 / PIC12 / PIC16 / PIC18 MCUs [(microchip.com/mplab/mplab-code-configurator)](https://www.microchip.com/mplab/mplab-code-configurator)
-     - Microchip PIC18F-Q Series Device Support (1.4.109) or newer [(packs.download.microchip.com/)](https://packs.download.microchip.com/) -->
-
 - MPLAB® X IDE 6.25.0 or newer [(MPLAB® X IDE 6.25)](https://www.microchip.com/en-us/development-tools-tools-and-software/mplab-x-ide)
 - MPLAB® XC8 3.0.0 or newer compiler [(MPLAB® XC8 3.0)](https://www.microchip.com/en-us/tools-resources/develop/mplab-xc-compilers/xc8)
+- MPLAB® Code Configurator [(MCC 5.6.2)](https://www.microchip.com/mplab/mplab-code-configurator) or newer
+- Microchip PIC18F-Q DFP [(1.28.451)](https://packs.download.microchip.com/) or newer
+
 
 ## Hardware Used
 
-<!-- All hardware used in this example must be listed here. Use unbreakable links!
-     - PIC18F47Q10 Curiosity Nano [(DM182029)](https://www.microchip.com/Developmenttools/ProductDetails/DM182029)
-     - Curiosity Nano Base for Click boards™ [(AC164162)](https://www.microchip.com/Developmenttools/ProductDetails/AC164162)
-     - POT Click board™ [(MIKROE-3402)](https://www.mikroe.com/pot-click) -->
+- [PIC18F57Q43 Curiosity Nano Evaluation Kit](https://www.microchip.com/en-us/development-tool/DM164150) 
+- [Curiosity Nano Touch Adapter](https://www.microchip.com/en-us/development-tool/AC80T88A)
+- [QT7 Xplained Pro Extension Kit](https://www.microchip.com/en-us/development-tool/ATQT7-XPRO)
+- USB Type-C® cable
 
 ## Setup
 
-<!-- Explain how to connect hardware and set up software. Depending on complexity, step-by-step instructions and/or tables and/or images can be used -->
+The Curiosity Nano Touch Adapter board features two Xplained Pro Extension Headers, supporting both Self and Mutual Capacitance Touch Extension Kits, along with two power configuration options and a header mount for the Nano Development board. The PIC18F57Q43 Curiosity Nano Evaluation Kit is mounted on the CNANO Touch Adapter. In this project, the PIC18F57Q43 Curiosity Nano Evaluation Kit along with the Curiosity Nano Touch Adapter serves as the circuit interface, connecting to the QT7 Xplained Pro board through extension header 1 as shown below.
+
+<br>![pic18f57q43_qt7](images/pic18f57q43_qt7.jpeg)<br>
 
 ## Operation
 
-<!-- Explain how to operate the example. Depending on complexity, step-by-step instructions and/or tables and/or images can be used -->
+Once the setup is ready, open the application project in IDE, build the project and program the target board. Button/Slider touch events are indicated by LEDs on the QT7 XPRO and can also be monitored in the MPLAB® Data Visualizer.
+
+### Other Features
+
+- The project supports unidirectional tuning.   
+
+### Monitoring Touch Data in MPLAB DV 
+
+Configure COM Port
+   - Select Autoconfigure in Variable Streamers tab
+   - Select the correct COM port in source
+   - Configuration files are stored as part of the project source files
+   - In Auto Configure Options, browse the ../touch/datastreamer/ project folder and click on Select Folder
+   - Update the Baud Rate to 38400 in COM Settings
+   - Start Streaming for COM data
+
+Detailed procedure for Data Visualization can be found in [Visualize Touch Data Using MPLAB® Data Visualizer](https://onlinedocs.microchip.com/oxy/GUID-1B9D4635-2151-4E5D-9BFB-EE9E513397AC-en-US-13/GUID-8F2641B0-4039-483B-9BE6-5141EE667743.html)
+
+### Known Issues
+Driven shield is disabled because the shield pin is on a non-supported port. The corresponding pin has been set as Output Low.  
+The project supports unidirectional tuning.  
+Button0 should be ignored as the pin used is connected to CLKIN.
+The TX and RX mentioned in the datasheet are swapped.   
 
 ## Summary
 
-<!-- Summarize what the example has shown -->
+This example project showcases how to interface the QT7 Self-Capacitance extension header with the PIC18F57Q43 microcontroller. It leverages the ADC in CVD mode to enable touch sensing and supports UART communication on the PIC18F57Q43. The application detects touch inputs from the self-capacitance buttons and slider on the QT7 XPRO board. When a touch is registered, the corresponding LED for each button or slider position lights up. Additional touch parameters can be monitored in MPLAB® Data Visualizer using the provided datastreamer files.
