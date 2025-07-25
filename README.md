@@ -36,7 +36,7 @@ This example showcases a self-capacitance touch application using the PIC18F57Q4
 
 ## Setup
 
-The Curiosity Nano Touch Adapter board features two Xplained Pro Extension Headers, supporting both Self- and Mutual-Capacitance Touch Extension Kits, along with two power configuration options and a header mount for the Nano Development board. The PIC18F57Q43 Curiosity Nano Evaluation Kit is mounted on the CNANO Touch Adapter. In this project, the PIC18F57Q43 Curiosity Nano Evaluation Kit along with the Curiosity Nano Touch Adapter serves as the circuit interface, connecting to the QT7 Xplained Pro board through extension header 1, as shown below.
+The Curiosity Nano Touch Adapter board features two Xplained Pro Extension Headers, supporting both Self- and Mutual-Capacitance Touch Extension Kits, along with two power configuration options and a header mount for the Nano Development board. The PIC18F57Q43 Curiosity Nano Evaluation Kit is mounted on the CNANO Touch Adapter. In this project, the PIC18F57Q43 Curiosity Nano Evaluation Kit along with the Curiosity Nano Touch Adapter serve as the circuit interface, connecting to the QT7 Xplained Pro board through extension header 1, as shown below.
 
 <br>![pic18f57q43_qt7](images/pic18f57q43_qt7.jpeg)<br>
 
