@@ -8,7 +8,7 @@
    </picture>
 </a>
 
-# Self-Capacitance Touch Sensors Example using QT7 Xplained Pro and PIC18F57Q43 Curiosity Nano Evaluation Kit
+# Self-Capacitance Touch Sensors Example Using QT7 Xplained Pro and PIC18F57Q43 Curiosity Nano Evaluation Kit
 
 This example showcases a self-capacitance touch application using the PIC18F57Q43 Curiosity Nano Evaluation Kit in combination with the QT7 Xplained Pro extension board. The project offers user feedback for touch events either through the on-board LEDs on the QT7 XPRO or by displaying data on a PC using MPLAB® Data Visualizer over USB.
 
@@ -51,10 +51,10 @@ Once the setup is ready, open the application project in IDE, build the project 
 ### Monitoring Touch Data in MPLAB® Data Visualizer 
 
 Configure the COM Port:
-   - Select Autoconfigure in __Variable Streamers__ tab
+   - Select Auto-configure in __Variable Streamers__ tab
    - Select the correct COM port in source
    - Configuration files are stored as part of the project source files
-   - In Auto Configure Options, navigate to `pic18f57q43-curiosity-nano-qt7-mplab-mcc.X/mcc_generated_files/touch/datastreamer/` folder and click select folder
+   - In Auto-configure Options, navigate to `pic18f57q43-curiosity-nano-qt7-mplab-mcc.X/mcc_generated_files/touch/datastreamer/` folder and click select folder
    - Update the Baud Rate to __38400__ in COM Settings
    - Start streaming for COM data
 
